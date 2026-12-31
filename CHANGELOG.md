@@ -4,6 +4,14 @@ All notable changes to the WildTruth scoring algorithm and legal documents are t
 
 ---
 
+## December 31, 2026 · Privacy policy 11.4
+
+[How WildTruth handles label photos](PRIVACY_POLICY_v11.html#label-photos) corrects an earlier statement about on-device processing. Ingredient and nutrition photos can be uploaded. Nutrition text recognition can use Google Cloud Vision before you confirm a result. The policy also explains private capture records, published contributions, account deletion, saved preferences, diagnostics and service providers.
+
+The [download page](trueatz_install.html) links to the App Store and Google Play. These website changes do not change scoring.
+
+---
+
 ## [v11.0] — May 3, 2026
 
 ### Legal
@@ -25,7 +33,7 @@ All notable changes to the WildTruth scoring algorithm and legal documents are t
 - App Store accountability laws addressed (Texas, Utah, Louisiana, California 2026)
 - Google Play Health Apps Policy disclaimer added
 - BIPA/CIPA/VPPA class-action carve-outs added
-- Photos confirmed never leave device — on-device ML Kit OCR only
+- Original photo-processing description, superseded by the December 31, 2026 correction above
 - Florida law jurisdiction with arbitration + 30-day opt-out
 - Liability cap = greater of $50 or 12 months of subscription fees
 

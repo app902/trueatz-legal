@@ -1,12 +1,16 @@
 # WildTruth Privacy Policy
 
-**Effective Date:** May 3, 2026
-**Last Updated:** August 21, 2026
-**Version:** 11.3
+**Original effective date** May 3, 2026<br>
+**Last updated** December 31, 2026<br>
+**Version** 11.4
+
+> **Correction about label photos.** Earlier wording incorrectly said that photos used for text recognition always stayed on your phone. WildTruth can upload ingredient and Nutrition Facts photos. Some nutrition scans can also use Google Cloud Vision before you tap Save. [Read how label scans work](#label-photos) and [how to request deletion](https://app902.github.io/trueatz-legal/DELETE_ACCOUNT.html).
+>
+> This update explains existing behavior. It also clarifies account backups, diagnostics, subscription services, product lookups and website hosting. Publishing this notice does not enable any new data collection.
 
 WildTruth is built on a simple promise: **we collect the minimum amount of data needed to make the App work, and we never sell it to anyone.** This document explains exactly what we collect, why, your choices, and your rights.
 
-If you have questions, email us at **app@trueatzapp.com**.
+If you have questions, email [app@trueatzapp.com](mailto:app@trueatzapp.com).
 
 This Policy is incorporated by reference into our Terms of Service.
 
@@ -14,7 +18,7 @@ This Policy is incorporated by reference into our Terms of Service.
 
 ## 1. Who We Are
 
-WildTruth, operated by the app owner ("we," "us," "our," the "Company"), is the operator of the WildTruth mobile application (the "App") and the website at trueatzapp.com (together, the "Service").
+WildTruth, operated by the app owner ("we," "us," "our," the "Company"), is the operator of the WildTruth mobile application (the "App") and its pages at trueatzapp.com and app902.github.io/trueatz-legal/ (together, the "Service").
 
 **Contact:**
 - Email: app@trueatzapp.com
@@ -35,42 +39,51 @@ Section headings in this Policy are for convenience only and do not affect inter
 - **Anonymous username** — auto-generated when you sign up; you may change it once per month
 - **Password** — stored only as a one-way hash; we never see your plaintext password
 
-We do **NOT** collect: real name, date of birth, phone number, address, gender, ethnicity, income, religion, political views, sexual orientation, biometric identifiers, or any government identifiers.
+We do **not** require the following to register for an account: real name, date of birth, phone number, address, gender, ethnicity, income, religion, political views, sexual orientation, biometric identifiers, or any government identifiers.
 
 ### 2.2 App activity (stored locally and in our cloud)
 
 - **Scan history** — products you've scanned (barcode + result)
 - **Points earned** — your contribution count and level
 - **Submissions** — products, ingredient lists, store information, and reports you submit
-- **OCR-extracted text** — text our software reads from product labels you photograph (see Section 2.5)
+- **Label scans** — the photos, text, scan identifiers and recognition results described in Section 2.5
+- **Allergen preferences** — if you select allergens, the App can back up these selections under your account to restore your alerts. These choices can reveal sensitive health information. Other users cannot view them on your profile.
+- **Profile details** — a profile photo and bio if you add them
 
 ### 2.3 Device & technical information (limited)
 
 - **Device type and OS version** — to debug crashes and improve compatibility
 - **App version** — to roll out updates safely
-- **Crash logs** — automatically generated when the App encounters an error, processed by **Firebase Crashlytics** (Google). Stack traces, device model, and OS version only — never personal content from your scans, submissions, or account. Used solely for debugging and product stability — never for advertising, profiling, or behavioral analytics.
+- **Error reports** — Sentry processes crash details, stack traces, app and device information, and diagnostic events such as scan failures. We use these reports to investigate problems with the App.
+- **Scan diagnostics** — we can record a capture identifier, processing steps and whether a label read succeeded. We use these records to troubleshoot failures and improve recognition.
 - **Push notification tokens** — a unique device-specific token used only to deliver notifications you've opted into
 
 ### 2.4 Subscription & payment data (Premium only)
 
 When you purchase a Premium subscription, **Apple App Store or Google Play Store handles the entire transaction**. We never see, receive, or store your full payment card details, billing address, or payment processor account.
 
-We receive only:
+When subscriptions are enabled, we use RevenueCat to connect purchases to an app user ID and manage access to Premium. Subscription data can include the following:
 - Your subscription status (active / cancelled / expired / refunded)
 - The subscription tier you purchased
 - A receipt token to verify your subscription with the store
 
-### 2.5 Photos and biometric data — what we do and don't do
+<a id="label-photos"></a>
 
-The App requires camera access to scan barcodes and product labels. There are three distinct ways images are handled, and we want to be explicit about all three:
+### 2.5 Label photos and text recognition
 
-**(a) Barcode scans** — processed entirely on your device. We extract only the numeric barcode value. The image is never uploaded.
+**Barcode scans.** Your phone reads the barcode. WildTruth uses the number for a product lookup. Scanning a barcode alone does not upload a picture of the package.
 
-**(b) Label OCR (text recognition)** — processed entirely on your device using **Google ML Kit's on-device text recognition library**. The OCR photo never leaves your device. Only the extracted text is uploaded to our database. After OCR processing, image data is discarded from device memory.
+**Ingredient photos.** WildTruth first reads text on your device using Google ML Kit. This is called optical character recognition (OCR). When you use the ingredient photo flow with a verified account, WildTruth can automatically upload your label photos and the text it read as it processes the capture. This can happen even if the App cannot score the product or you do not separately attach a photo to a submission.
 
-**(c) User-attached product photos (optional, only when you choose)** — when you tap "+ Submit Product" and explicitly attach a photo of a product (front-of-package image, label photo, etc.), that photo IS uploaded to our database (Firebase Cloud Storage) and may be displayed publicly to other users alongside the product entry. **You decide what to upload and what's in the photo.**
+**Nutrition Facts photos.** WildTruth first tries to read the panel on your device. For a signed-in user, if the App cannot read the carbohydrate amount or serving weight, it can send a copy of the photo, a capture identifier, the shot number and the barcode when available to our cloud service for a second reading. This can happen **before you save or confirm the numbers**. When enabled, the service can send the image to Google Cloud Vision to recognize text. If you save a panel or send it for review, WildTruth can also upload the photo, recognized text and any corrections you submit.
 
-**Across all three image types:**
+**What we store.** WildTruth uses Firebase Cloud Storage for uploaded photos and Firestore for associated records. These can include your account ID, the barcode if available, a capture ID, the time of capture, the text and its position on the label, and a reference to the image. The App normally resizes a photo for storage. If resizing fails, it may upload the original. Authorized reviewers can use these records to check submissions, correct food information and investigate reading errors. See Section 10 for retention.
+
+**What other people can see.** An uploaded label capture is not automatically a public photo. Approved ingredients, nutrition values and a copy of an approved Nutrition Facts photo can appear on the public product page. If you attach a product photo for review, we upload it and may publish it on approval. A profile photo you choose to share can appear on your profile.
+
+**Your choices.** To avoid sending a label photo, use barcode lookup or type the ingredients in the private manual entry screen. Keep faces, receipts, addresses and other personal details out of pictures. If you have already sent an image and want to request removal, email [app@trueatzapp.com](mailto:app@trueatzapp.com?subject=Photo%20removal) with the product name and barcode if known. See Section 9 for account deletion.
+
+**Biometric data**
 
 We do **NOT** extract, generate, store, or analyze biometric identifiers of any kind, including face geometry, facial recognition templates, fingerprint patterns, iris scans, retina scans, voiceprints, hand geometry, or palm geometry.
 
@@ -78,9 +91,9 @@ We do **NOT** detect, identify, recognize, or track individual people in photos.
 
 **We have designed the App to avoid collecting biometric identifiers as defined by the Illinois Biometric Information Privacy Act (BIPA), Texas Capture or Use of Biometric Identifier Act (CUBI), Washington's biometric statute, and comparable laws.**
 
-If you submit a photo (option c above) that incidentally contains a person — for example, your hand holding a product — please be aware that photo will be publicly visible in the food database. We recommend cropping out hands, faces, or any identifying information before submitting.
+### 2.6 Information we do not ask you to provide
 
-### 2.6 What we never collect
+Please avoid including personal information in public names, descriptions, pictures or other submissions. We do not ask you for the following:
 
 - Your real name
 - Your home, work, or shipping address
@@ -88,10 +101,10 @@ If you submit a photo (option c above) that incidentally contains a person — f
 - Your social security number, driver's license, passport, or any government ID
 - Your payment information beyond what your app store handles
 - Your contacts, microphone audio, or files outside the App
-- Your precise GPS location or coarse location
+- GPS coordinates or location permission. A store you choose to name or the network address used to connect to a service may indicate your general location.
 - Your browsing history outside the App
 - Your photos other than those you explicitly capture or attach for the App's stated purpose
-- Special category data under GDPR (race, ethnicity, religion, political views, sex life, sexual orientation, biometric data, health data, genetic data, trade union membership)
+- Medical records or diagnoses. The optional allergen settings described in Section 2.2 may reveal dietary or health information.
 
 ---
 
@@ -103,9 +116,9 @@ The App requests these device permissions:
 |---|---|---|
 | Camera | Scan barcodes and read product labels | Required for core function |
 | Notifications | Send recall alerts and achievements (if you opt in) | Optional — App works without it |
-| Photo library / files | Only if you choose to attach a photo via "+ Submit Product" | Optional — App works without it |
+| Photo library / files | Use a picture you select for a label, product or profile | Optional |
 
-We do **NOT** request: location, contacts, microphone, calendar, motion data, background activity, health data, or any other device permissions.
+The App does not request access to device location, contacts, the microphone, calendar, motion sensors or health records to scan products.
 
 You can revoke any permission at any time through your device's settings.
 
@@ -116,7 +129,7 @@ You can revoke any permission at any time through your device's settings.
 We use the data above only for these purposes:
 
 1. **To run the App** — sign you in, save your scans, sync points across devices, deliver Premium features
-2. **To improve the food database** — your submissions and OCR-extracted text help fill in missing products for the community
+2. **To read labels and improve the food database** — process photos, verify ingredients and nutrition information, correct errors and review community contributions
 3. **To send transactional emails** (always on while account is active) — verification, password reset, security alerts, account closure confirmations, subscription receipts and renewal warnings, material changes to this Policy or our Terms, service availability or downtime notices. **Transactional emails are not marketing emails** and cannot be unsubscribed from individually while your account is active.
 4. **To send optional push notifications** — see Section 6
 5. **To debug and improve the App** — fix crashes, optimize performance, identify bugs
@@ -139,11 +152,14 @@ We do **NOT** use your data for:
 
 We share **only** what's necessary, and **only** with these categories of trusted partners:
 
-- **Firebase / Google Cloud (Google LLC)** — our authentication, database, file storage, push notification, and crash reporting backend; stores your account info, scans, submissions, attached photos, and crash logs. Google's processing is governed by their Data Processing Addendum: cloud.google.com/terms/data-processing-addendum
+- **Firebase and Google Cloud** — sign-in, database services, file storage and processing of scans and submissions, including label photos. When a nutrition photo needs a second reading, our service may use Google Cloud Vision as described in Section 2.5.
+- **Sentry** — processes error reports and diagnostic data so we can investigate crashes and failed scans.
+- **RevenueCat** — manages subscription status and access to Premium when enabled.
+- **Website hosts** — GitHub Pages and our domain provider Squarespace handle web requests as described in Section 14.
 - **Apple App Store / Google Play Store** — handle App installation, subscriptions, and any in-app purchases (we never see your full payment details)
-- **Open Food Facts (open-source food database)** — when we fetch product information, we send only the barcode, never your identity or any account data. Open Food Facts may log API requests according to their own privacy policy at openfoodfacts.org/privacy.
+- **Open Food Facts and USDA FoodData Central** — we can use the barcode to look up product information. These services also receive network request information, such as the IP address. We do not include your WildTruth user ID in the barcode query.
 
-Data shared with our service providers (Firebase, Apple, Google) is **not a "sale" or "sharing" under CCPA / CPRA** because these providers are bound by written contracts that prohibit them from using the data for their own commercial purposes outside of providing contracted services.
+We use service providers to operate WildTruth. We do not sell your personal information or share it for cross-context behavioral advertising.
 
 We do **NOT** share your data with:
 - Advertising networks for the sale of your data (we never sell your data; we currently use no ad SDK — see Section 13 if this changes)
@@ -217,20 +233,25 @@ Some things you do in WildTruth are visible to other users:
 **PUBLIC** (visible to other users):
 - Display name and anonymous username
 - Level (Sprout, Foodie, Health Hunter, Food Guardian, Champion, Founders Circle) and points total
-- Submissions to the public food database (ingredient lists, store information, OCR-extracted text, attached photos)
+- Product information shared with the community, including approved ingredient lists, store information, nutrition values and published product or Nutrition Facts photos
 - Reports you file on existing products
-- Upvotes and downvotes you cast
+- Your profile photo and bio if you add them
 
-**PRIVATE** (visible only to you):
+**PRIVATE** (not shown to other users on your public profile)
+
+Authorized staff and service providers can access data needed to operate the App, as described above.
+
+- Private label captures and review records, apart from information or images that are published after review
+- Saved allergen preferences
 - Email address
 - Scan history
-- Manual entries you type (these never leave your device)
+- Ingredients typed in the private manual analysis screen. The separate product contribution and nutrition correction flows send information for review.
 - "Blacklist" or custom avoid lists (Premium feature)
 - Crash logs
 - Subscription status
 - Any data tied to your account that is not explicitly listed as Public
 
-If you don't want a submission, photo, or attribution to be public, **don't submit it**.
+If you do not want a photo or a contribution to be public, avoid the contribution and publication features. Section 2.5 explains when photo processing can begin before a submission.
 
 ---
 
@@ -278,10 +299,10 @@ To exercise any of these rights, go to the **About** tab → tap your **Profile*
 
 **Deletion is scheduled, not immediate.** When you confirm deletion in the App, your account is scheduled for deletion **7 days** later. Throughout those 7 days your account keeps working normally and you can change your mind — return to the same Profile screen and tap **Cancel deletion**. Once that grace period ends and deletion actually starts, it can no longer be stopped or cancelled.
 
-Step-by-step instructions, and a full list of what is deleted and what is retained, are published at https://app902.github.io/trueatz-legal/DELETE_ACCOUNT.html.
+See the [account deletion instructions and list of retained data](https://app902.github.io/trueatz-legal/DELETE_ACCOUNT.html).
 
 If you delete your account:
-- Your email, scan history, and personal data are permanently removed within 30 days
+- Account data, including saved allergen preferences, private label photos and the corresponding text records, is scheduled for removal within 30 days as described in the account deletion instructions.
 - Submissions you made to the public food database will be **pseudonymized** — your username is replaced with a generic label such as "Anonymous Contributor" and any link to your account is severed. The submission data itself (ingredient lists, photos you submitted) may continue to be displayed publicly because it is part of the shared community database.
 - Backup copies are purged within 90 days
 
@@ -341,10 +362,10 @@ We process such requests under the same procedures described above.
 |---|---|
 | Account data (email, display name, username) | Active life of account; deleted within 30 days of account closure |
 | Scan history | Active life of account; deleted with account |
-| OCR-extracted text (in cloud database) | Indefinitely (pseudonymized after account deletion) |
-| User-attached product photos (Firebase Storage) | Indefinitely (pseudonymized after account deletion) |
-| OCR original photos | Never stored — discarded from device memory after on-device processing |
-| Crash logs | 90 days, then deleted |
+| Private label photos, extracted text and associated capture records | We keep these for review and troubleshooting. They may remain while the account is active. Account deletion includes removal of these private records within 30 days. |
+| Unpublished product and profile photos | Removed as part of account deletion. |
+| Published ingredients, nutrition data and approved product or nutrition photos | Can remain indefinitely in the food database after the account link is removed. Email us to request removal of a published photo. |
+| Crash logs and error reports | 90 days, then deleted |
 | Push notification tokens | Refreshed by device; deleted with account |
 | Submissions to public food database | Indefinitely (pseudonymized after account deletion) |
 | Subscription receipts | 4 years (US tax / consumer protection statutes of limitations) |
@@ -404,16 +425,20 @@ By using the App from outside the US, you acknowledge this transfer.
 
 ## 13. Third-Party Services and SDKs
 
-The App currently contains **no advertising SDKs and no third-party analytics or marketing trackers**. If we introduce an advertising SDK in the future (free tier only, e.g. Google AdMob), we will add it to the table below and update this Policy. Our complete list of third-party services:
+The App uses the following services. We use diagnostics to improve the App. We do not use an advertising SDK or marketing trackers.
 
 | Service | Purpose | Data shared |
 |---|---|---|
 | Firebase Authentication (Google) | User sign-in & verification | Email, password hash, device token |
-| Firebase Firestore (Google) | Database | Account, scans, submissions |
-| Firebase Cloud Storage (Google) | File storage for product images you choose to submit | Submitted images only |
+| Firebase Firestore (Google) | Database and review queue | Account, saved preferences, scans, text and capture metadata, submissions |
+| Firebase Cloud Storage (Google) | Photo storage | Label captures, product photos, profile pictures |
 | Firebase Cloud Messaging (Google) | Push notifications | Device push token |
-| Firebase Crashlytics (Google) | Crash reporting | Anonymous stack traces, device model, OS version |
-| Google ML Kit Text Recognition (on-device) | Reading text from photos | None — runs entirely on your device |
+| Sentry | Error reporting | Stack traces, app and device details and diagnostic events |
+| RevenueCat | Subscription management when enabled | App user identifier, purchase and subscription information |
+| Google ML Kit Text Recognition | First pass on the phone | This step runs locally. Separate uploads are described in Section 2.5. |
+| Google Cloud Functions and Cloud Vision | Additional nutrition text recognition | A label image and scan metadata go to our backend. The image may go to Cloud Vision. |
+| Open Food Facts and USDA FoodData Central | Product lookup | Barcode and network request information |
+| GitHub Pages and Squarespace | Website hosting and domain services | Web requests, including IP address |
 | Apple App Store / Google Play Store | App distribution & in-app purchases | Subscription status, receipt token |
 | Open Food Facts API | Public food database lookups | Barcode only |
 
@@ -427,7 +452,9 @@ If we add or remove third-party services in a way that materially changes how yo
 
 The WildTruth mobile App does not use cookies (cookies are a web browser concept).
 
-The trueatzapp.com **website** is currently a placeholder marketing site with no analytics, no third-party trackers, and no advertising cookies. If we expand the website to include analytics, login, interactive features, or any cookie-using functionality, we will:
+WildTruth uses Squarespace for the trueatzapp.com domain and GitHub Pages to host its download and information pages. When you visit, these providers can receive your IP address, browser details and the address requested. GitHub logs visitor IP addresses for security. Our download page uses no advertising cookies, tracking pixels or analytics scripts. Opening an app store takes you to a separate service with its own privacy policy.
+
+If we add website analytics, login or features that use cookies, we will:
 
 - Update this Policy first
 - Post a cookie banner with consent options where required
@@ -466,7 +493,7 @@ A historical archive of prior versions is available on request via app@trueatzap
 
 Questions, concerns, or want to exercise your rights?
 
-**Email:** app@trueatzapp.com
+**Email:** [app@trueatzapp.com](mailto:app@trueatzapp.com)
 
 **Subject prefixes:**
 - "Privacy Request" — general privacy question
