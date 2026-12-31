@@ -19,7 +19,7 @@ body{color:var(--pine);background:var(--paper);margin:0;font:1rem/1.5 -apple-sys
 a{color:inherit;text-underline-offset:.21em}
 a:focus-visible,summary:focus-visible{outline:3px solid #bb4700;outline-offset:5px;border-radius:5px}
 a:hover{text-decoration:underline}
-.wrap{width:min(1160px,88%);margin-inline:auto}
+.wrap{width:min(1160px,88%);margin-left:auto;margin-right:auto}
 header,.nav,.brand,.stores,.nav a,.support,.end,.foot,.links,.scan,.tag{display:flex;align-items:center}
 header{justify-content:space-between;min-height:94px;gap:24px;border-bottom:1px solid var(--rule)}
 .brand{font-weight:800;letter-spacing:-1.4px;text-decoration:none;gap:7px;font-size:1.9rem;line-height:1.1}
@@ -117,8 +117,18 @@ details a{color:var(--pine);font-weight:600}
  .foot{padding:36px 0 16px;align-items:flex-start;flex-direction:column;gap:13px}
  .links{gap:0 21px}
 }
-@media(max-width:375px){.nav>a:first-child{display:none}.stores{gap:6px}.store{font-size:.97rem}.store svg{width:20px}.end{padding-inline:4px}}
+@media(max-width:375px){.nav .support svg{display:none}.stores{gap:6px}.store{font-size:.97rem}.store svg{width:20px}.end{padding-left:4px;padding-right:4px}}
 @media(max-width:315px){.stores{flex-direction:column}.store{width:90%}h1{font-size:2.35rem}.brand{font-size:1.31rem}.nav{font-size:.8rem}}
+/* Older embedded browsers do not place gaps between flex items. */
+@supports not (inset:0){
+ .brand,.nav,.tag,.links,.stores,.store,.support,.scan{gap:0}
+ .brand svg,.tag svg,.store svg,.scan svg{margin-right:6px}
+ .support svg{margin-left:4px}
+ .nav a:not(:last-child),.links a:not(:last-child){margin-right:16px}
+ .store+.store{margin-left:8px}
+ @media(max-width:780px){.foot .brand{margin-bottom:12px}}
+ @media(max-width:315px){.store+.store{margin:8px 0 0}}
+}
 </style>
 </head>
 <body>
