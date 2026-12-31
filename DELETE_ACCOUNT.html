@@ -17,21 +17,21 @@
     background: #fafafa;
   }
   h1 {
-    color: #16a34a;
+    color: #013B1C;
     font-size: 32px;
-    border-bottom: 3px solid #16a34a;
+    border-bottom: 3px solid #013B1C;
     padding-bottom: 12px;
     margin-top: 0;
   }
   h2 {
-    color: #15803d;
+    color: #013B1C;
     font-size: 22px;
     margin-top: 36px;
     border-bottom: 1px solid #e5e7eb;
     padding-bottom: 6px;
   }
-  h3 { color: #166534; font-size: 17px; margin-top: 24px; }
-  h4 { color: #166534; font-size: 15px; margin-top: 20px; }
+  h3 { color: #013B1C; font-size: 17px; margin-top: 24px; }
+  h4 { color: #013B1C; font-size: 15px; margin-top: 20px; }
   p { margin: 12px 0; }
   strong { color: #0f172a; }
   ul, ol { padding-left: 24px; }
@@ -56,13 +56,13 @@
     font-size: 0.92em;
   }
   blockquote {
-    border-left: 4px solid #16a34a;
+    border-left: 4px solid #013B1C;
     background: #f0fdf4;
     padding: 12px 18px;
     margin: 16px 0;
-    color: #166534;
+    color: #013B1C;
   }
-  a { color: #16a34a; text-decoration: none; }
+  a { color: #013B1C; text-decoration: none; }
   a:hover { text-decoration: underline; }
   em { color: #475569; }
   @media (max-width: 600px) {
@@ -70,10 +70,19 @@
     h1 { font-size: 26px; }
     h2 { font-size: 19px; }
   }
+  body { color:#18291f; background:#fff; overflow-wrap:anywhere }
+  a { color:#013B1C; text-decoration:underline; text-underline-offset:.18em }
+  nav { display:flex; flex-wrap:wrap; gap:12px 22px; align-items:center; justify-content:space-between; margin-bottom:24px; font-weight:bold; }
+  nav a{display:inline-flex; align-items:center;min-height:44px}
+  th {background:#EEF8F1}
+  pre { white-space:pre-wrap; overflow-wrap:anywhere; }
+  @media(max-width:540px){th,td{padding:6px} table{font-size:.9375rem}}
 </style>
 
 </head>
 <body>
+<nav aria-label="WildTruth"><a href="./">WildTruth home</a><a href="PRIVACY_POLICY_v11.html">Privacy</a></nav>
+<main>
 <h1>Delete Your WildTruth Account</h1>
 <p><strong>Last Updated:</strong> August 15, 2026</p>
 <p>This page explains how to delete your WildTruth account and what happens to your data when you do. You can delete your account yourself inside the app. You do not need to ask us for permission.</p>
@@ -83,10 +92,10 @@
 <table>
 <tbody>
 <tr><th>App name shown on device</th><td>WildTruth</td></tr>
-<tr><th>Android package</th><td><code>com.trueatz.app</code></td></tr>
+<tr><th>Android app</th><td><a href="https://play.google.com/store/apps/details?id=com.trueatz.app">WildTruth Food Scanner on Google Play</a></td></tr>
 <tr><th>Developer</th><td>WildTruth, operated by the app owner</td></tr>
 <tr><th>Country of operation</th><td>Florida, United States</td></tr>
-<tr><th>Contact</th><td>app@trueatzapp.com</td></tr>
+<tr><th>Contact</th><td><a href="mailto:app@trueatzapp.com">WildTruth Support</a></td></tr>
 </tbody>
 </table>
 <p>This page covers only the app published under the package name above.</p>
@@ -125,7 +134,7 @@
 <hr />
 <h2>3. If you cannot use the in-app option</h2>
 <p>Email us instead if you cannot sign in, if you have already uninstalled the app, or if the app will not let you delete your account for any reason.</p>
-<p><strong>Email:</strong> <a href="mailto:app@trueatzapp.com?subject=Account%20Deletion%20Request">app@trueatzapp.com</a><br />
+<p><strong>Email:</strong> <a href="mailto:app@trueatzapp.com?subject=Account%20Deletion%20Request">WildTruth Support</a><br />
 <strong>Subject:</strong> Account Deletion Request</p>
 <p>Include the <strong>email address on the WildTruth account</strong> you want deleted. We need it to find the right account. We will review the request and process the deletion.</p>
 <p>As stated in our Privacy Policy, we respond to requests like this within 30 days (45 days for California CCPA requests, where the law allows).</p>
@@ -164,7 +173,7 @@
 <p>Why: this information is the shared food database that other people rely on. Removing it would take accurate food information away from everyone else. So the content stays and the person is removed from it.</p>
 <h3>Product photos already published</h3>
 <p>If a photo you uploaded was already published on a product page, <strong>the photo itself stays</strong>. The record linking it to you is deleted, so the photo is no longer attributed to anyone.</p>
-<p>If you would rather a published photo were taken down as well, email us at <a href="mailto:app@trueatzapp.com?subject=Account%20Deletion%20Request">app@trueatzapp.com</a> and say which product it is on.</p>
+<p>If you would rather a published photo were taken down as well, email <a href="mailto:app@trueatzapp.com?subject=Account%20Deletion%20Request">WildTruth Support</a> and say which product it is on.</p>
 <h3>A de-identified financial record</h3>
 <p>We keep a stripped-down record of points and payouts so our financial history stays complete after the account is gone.</p>
 <p>Each kept record holds only <strong>an amount, a type, and a date to the day</strong>. It deliberately contains <strong>no user ID, no barcode, no source record ID, and no exact time</strong>. The date is reduced to the day on purpose, because a precise time plus an amount could be matched against public data. Nothing in it points back to you.</p>
@@ -177,11 +186,12 @@
 <hr />
 <h2>6. Related pages</h2>
 <ul>
-<li><a href="https://app902.github.io/trueatz-legal/PRIVACY_POLICY_v11.html">Privacy Policy</a></li>
-<li><a href="https://app902.github.io/trueatz-legal/TERMS_OF_SERVICE_v11.html">Terms of Service</a></li>
+<li><a href="PRIVACY_POLICY_v11.html">Privacy Policy</a></li>
+<li><a href="TERMS_OF_SERVICE_v11.html">Terms of Service</a></li>
 </ul>
-<p>If anything on this page is unclear, email <a href="mailto:app@trueatzapp.com?subject=Account%20Deletion%20Request">app@trueatzapp.com</a>.</p>
+<p>If anything on this page is unclear, email <a href="mailto:app@trueatzapp.com?subject=Account%20Deletion%20Request">WildTruth Support</a>.</p>
 <hr />
 <p><em>WildTruth — Real food. Real science. Your account is yours to delete.</em></p>
+</main>
 </body>
 </html>

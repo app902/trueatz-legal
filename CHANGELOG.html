@@ -17,21 +17,21 @@
     background: #fafafa;
   }
   h1 {
-    color: #16a34a;
+    color: #013B1C;
     font-size: 32px;
-    border-bottom: 3px solid #16a34a;
+    border-bottom: 3px solid #013B1C;
     padding-bottom: 12px;
     margin-top: 0;
   }
   h2 {
-    color: #15803d;
+    color: #013B1C;
     font-size: 22px;
     margin-top: 36px;
     border-bottom: 1px solid #e5e7eb;
     padding-bottom: 6px;
   }
-  h3 { color: #166534; font-size: 17px; margin-top: 24px; }
-  h4 { color: #166534; font-size: 15px; margin-top: 20px; }
+  h3 { color: #013B1C; font-size: 17px; margin-top: 24px; }
+  h4 { color: #013B1C; font-size: 15px; margin-top: 20px; }
   p { margin: 12px 0; }
   strong { color: #0f172a; }
   ul, ol { padding-left: 24px; }
@@ -56,13 +56,13 @@
     font-size: 0.92em;
   }
   blockquote {
-    border-left: 4px solid #16a34a;
+    border-left: 4px solid #013B1C;
     background: #f0fdf4;
     padding: 12px 18px;
     margin: 16px 0;
-    color: #166534;
+    color: #013B1C;
   }
-  a { color: #16a34a; text-decoration: none; }
+  a { color: #013B1C; text-decoration: none; }
   a:hover { text-decoration: underline; }
   em { color: #475569; }
   @media (max-width: 600px) {
@@ -70,10 +70,19 @@
     h1 { font-size: 26px; }
     h2 { font-size: 19px; }
   }
+  body { color:#18291f; background:#fff; overflow-wrap:anywhere }
+  a { color:#013B1C; text-decoration:underline; text-underline-offset:.18em }
+  nav { display:flex; flex-wrap:wrap; gap:12px 22px; align-items:center; justify-content:space-between; margin-bottom:24px; font-weight:bold; }
+  nav a{display:inline-flex; align-items:center;min-height:44px}
+  th {background:#EEF8F1}
+  pre { white-space:pre-wrap; overflow-wrap:anywhere; }
+  @media(max-width:540px){th,td{padding:6px} table{font-size:.9375rem}}
 </style>
 
 </head>
 <body>
+<nav aria-label="WildTruth"><a href="./">WildTruth home</a><a href="PRIVACY_POLICY_v11.html">Privacy</a></nav>
+<main>
 <h1>WildTruth CHANGELOG</h1>
 <p>All notable changes to the WildTruth scoring algorithm and legal documents are tracked here. Public-facing for transparency and to demonstrate good-faith iteration.</p>
 <hr />
@@ -134,6 +143,7 @@
 <h2>Philosophy notes</h2>
 <p>WildTruth scoring rejects outdated Nutri-Score dogma. Saturated fat from real meat, calorie density, and natural sodium are not penalized. Chemical additives, nitrites, seed oils, refined sugar, and ultra-processed foods are.</p>
 <p>This CHANGELOG is public so users, brands, and regulators can audit every scoring rule change with date and rationale. Brands cannot pay to influence scores. No food brand can buy or influence a better score. WildTruth has no commercial relationships with food manufacturers that affect scoring.</p>
-<p>For questions: <strong>app@trueatzapp.com</strong></p>
+<p>For questions: <strong><a href="mailto:app@trueatzapp.com">WildTruth Support</a></strong></p>
+</main>
 </body>
 </html>

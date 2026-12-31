@@ -4,13 +4,13 @@
 **Last updated** December 31, 2026<br>
 **Version** 11.4
 
-> **Correction about label photos.** Earlier wording incorrectly said that photos used for text recognition always stayed on your phone. WildTruth can upload ingredient and Nutrition Facts photos. Some nutrition scans can also use Google Cloud Vision before you tap Save. [Read how label scans work](#label-photos) and [how to request deletion](https://app902.github.io/trueatz-legal/DELETE_ACCOUNT.html).
+> **Correction about label photos.** Earlier wording incorrectly said that photos used for text recognition always stayed on your phone. WildTruth can upload ingredient and Nutrition Facts photos. Some nutrition scans can also use Google Cloud Vision before you tap Save. [Read how label scans work](#label-photos) and [how to request deletion](DELETE_ACCOUNT.html).
 >
 > This update explains existing behavior. It also clarifies account backups, diagnostics, subscription services, product lookups and website hosting. Publishing this notice does not enable any new data collection.
 
 WildTruth is built on a simple promise: **we collect the minimum amount of data needed to make the App work, and we never sell it to anyone.** This document explains exactly what we collect, why, your choices, and your rights.
 
-If you have questions, email [app@trueatzapp.com](mailto:app@trueatzapp.com).
+If you have questions, email [WildTruth Support](mailto:app@trueatzapp.com).
 
 This Policy is incorporated by reference into our Terms of Service.
 
@@ -18,10 +18,10 @@ This Policy is incorporated by reference into our Terms of Service.
 
 ## 1. Who We Are
 
-WildTruth, operated by the app owner ("we," "us," "our," the "Company"), is the operator of the WildTruth mobile application (the "App") and its pages at trueatzapp.com and app902.github.io/trueatz-legal/ (together, the "Service").
+WildTruth, operated by the app owner ("we," "us," "our," the "Company"), is the operator of the WildTruth mobile application (the "App") and its WildTruth download, support and information pages (together, the "Service").
 
 **Contact:**
-- Email: app@trueatzapp.com
+- Email: [WildTruth Support](mailto:app@trueatzapp.com)
 - Country of operation: Florida, United States
 
 For users in the European Economic Area (EEA) or United Kingdom, WildTruth, operated by the app owner, is the data controller for personal data described in this Policy. We do not currently appoint a designated EU representative under GDPR Article 27 because our processing of EEA/UK personal data is occasional, low-risk, and not large-scale. We do not require a Data Protection Officer under GDPR Article 37 because our processing does not involve large-scale systematic monitoring or large-scale processing of special category data. We will appoint a representative or DPO if our processing scope changes and update this Policy accordingly.
@@ -81,7 +81,7 @@ When subscriptions are enabled, we use RevenueCat to connect purchases to an app
 
 **What other people can see.** An uploaded label capture is not automatically a public photo. Approved ingredients, nutrition values and a copy of an approved Nutrition Facts photo can appear on the public product page. If you attach a product photo for review, we upload it and may publish it on approval. A profile photo you choose to share can appear on your profile.
 
-**Your choices.** To avoid sending a label photo, use barcode lookup or type the ingredients in the private manual entry screen. Keep faces, receipts, addresses and other personal details out of pictures. If you have already sent an image and want to request removal, email [app@trueatzapp.com](mailto:app@trueatzapp.com?subject=Photo%20removal) with the product name and barcode if known. See Section 9 for account deletion.
+**Your choices.** To avoid sending a label photo, use barcode lookup or type the ingredients in the private manual entry screen. Keep faces, receipts, addresses and other personal details out of pictures. If you have already sent an image and want to request removal, email [WildTruth Support](mailto:app@trueatzapp.com?subject=Photo%20removal) with the product name and barcode if known. See Section 9 for account deletion.
 
 **Biometric data**
 
@@ -155,7 +155,7 @@ We share **only** what's necessary, and **only** with these categories of truste
 - **Firebase and Google Cloud** — sign-in, database services, file storage and processing of scans and submissions, including label photos. When a nutrition photo needs a second reading, our service may use Google Cloud Vision as described in Section 2.5.
 - **Sentry** — processes error reports and diagnostic data so we can investigate crashes and failed scans.
 - **RevenueCat** — manages subscription status and access to Premium when enabled.
-- **Website hosts** — GitHub Pages and our domain provider Squarespace handle web requests as described in Section 14.
+- **Website hosts** — OpenAI, Cloudflare, GitHub Pages and our domain providers can handle web requests as described in Section 14.
 - **Apple App Store / Google Play Store** — handle App installation, subscriptions, and any in-app purchases (we never see your full payment details)
 - **Open Food Facts and USDA FoodData Central** — we can use the barcode to look up product information. These services also receive network request information, such as the IP address. We do not include your WildTruth user ID in the barcode query.
 
@@ -276,9 +276,9 @@ Several U.S. states have enacted "App Store Accountability" laws taking effect i
 
 We comply with the U.S. Children's Online Privacy Protection Act (COPPA). We do not knowingly market to or collect personal information from children under 13.
 
-**If you are a parent who used your own email to create an account on behalf of a child under 13, please contact us immediately at app@trueatzapp.com.** We will delete the account and all associated data within 7 days. Parental email addresses associated with under-13 accounts will also be removed.
+**If you are a parent who used your own email to create an account on behalf of a child under 13, please contact [WildTruth Support](mailto:app@trueatzapp.com) immediately.** We will delete the account and all associated data within 7 days. Parental email addresses associated with under-13 accounts will also be removed.
 
-If you are a parent and discover your child has independently created an account, email app@trueatzapp.com and we will delete the account and data within 7 days.
+If you are a parent and discover your child has independently created an account, email [WildTruth Support](mailto:app@trueatzapp.com) and we will delete the account and data within 7 days.
 
 ---
 
@@ -295,11 +295,11 @@ You have the right to:
 - **Opt out** of any sharing or sale of your personal information (we don't sell or share, but the opt-out exists)
 - **Lodge a complaint** with a regulator (see below)
 
-To exercise any of these rights, go to the **About** tab → tap your **Profile** → use **Sign Out**, **Delete Account**, or email app@trueatzapp.com.
+To exercise any of these rights, go to the **About** tab → tap your **Profile** → use **Sign Out**, **Delete Account**, or email [WildTruth Support](mailto:app@trueatzapp.com).
 
 **Deletion is scheduled, not immediate.** When you confirm deletion in the App, your account is scheduled for deletion **7 days** later. Throughout those 7 days your account keeps working normally and you can change your mind — return to the same Profile screen and tap **Cancel deletion**. Once that grace period ends and deletion actually starts, it can no longer be stopped or cancelled.
 
-See the [account deletion instructions and list of retained data](https://app902.github.io/trueatz-legal/DELETE_ACCOUNT.html).
+See the [account deletion instructions and list of retained data](DELETE_ACCOUNT.html).
 
 If you delete your account:
 - Account data, including saved allergen preferences, private label photos and the corresponding text records, is scheduled for removal within 30 days as described in the account deletion instructions.
@@ -320,7 +320,7 @@ California residents have additional rights:
 
 **As of May 2, 2026, WildTruth has never sold or shared personal information** as defined by the California Consumer Privacy Act (CCPA) and California Privacy Rights Act (CPRA), and has not sold or shared personal information in the preceding 12 months.
 
-Because we do not sell or share personal information, we are not required to display a "Do Not Sell or Share My Personal Information" link. However, you may email app@trueatzapp.com with subject "California Privacy Request" to receive written confirmation of our non-sale status or exercise other CCPA / CPRA rights.
+Because we do not sell or share personal information, we are not required to display a "Do Not Sell or Share My Personal Information" link. However, you may email [WildTruth Support](mailto:app@trueatzapp.com) with subject "California Privacy Request" to receive written confirmation of our non-sale status or exercise other CCPA / CPRA rights.
 
 You may designate an authorized agent to make a request on your behalf, subject to our verification of the agent's authority and your identity.
 
@@ -337,11 +337,11 @@ EEA and UK residents have rights including access, rectification, erasure, restr
 
 For UK users, we rely on the UK International Data Transfer Agreement (IDTA) or the UK Addendum to EU Standard Contractual Clauses for transfers to the United States.
 
-To file a complaint, contact your local data protection authority or email us first at app@trueatzapp.com. UK users may contact the Information Commissioner's Office (ICO) at ico.org.uk.
+To file a complaint, contact your local data protection authority or email us first at [WildTruth Support](mailto:app@trueatzapp.com). UK users may contact the Information Commissioner's Office (ICO) at ico.org.uk.
 
 ### 9.3 Other U.S. states
 
-Residents of Virginia (VCDPA), Colorado (CPA), Connecticut (CTDPA), Utah (UCPA), Texas (TDPSA), Oregon (OCPA), Montana (MCDPA), and other states with comprehensive privacy laws have similar rights to access, delete, correct, and opt out of targeted advertising or profiling. Email app@trueatzapp.com to exercise your rights.
+Residents of Virginia (VCDPA), Colorado (CPA), Connecticut (CTDPA), Utah (UCPA), Texas (TDPSA), Oregon (OCPA), Montana (MCDPA), and other states with comprehensive privacy laws have similar rights to access, delete, correct, and opt out of targeted advertising or profiling. Email [WildTruth Support](mailto:app@trueatzapp.com) to exercise your rights.
 
 All US users may also file complaints with the **Federal Trade Commission** at ftc.gov/complaint.
 
@@ -389,7 +389,7 @@ We protect your data using:
 
 ### 11.2 Your responsibility
 
-**You are responsible for keeping your password confidential and your account secure.** Notify us immediately at app@trueatzapp.com if you suspect unauthorized access to your account.
+**You are responsible for keeping your password confidential and your account secure.** Notify us immediately at [WildTruth Support](mailto:app@trueatzapp.com) if you suspect unauthorized access to your account.
 
 **We are not liable for losses, charges, submissions, content, or other consequences resulting from your failure to maintain account security or from your sharing of credentials with others**, except as required by applicable law.
 
@@ -401,7 +401,7 @@ We protect your data using:
 - Report to relevant authorities as required by law
 - Provide information about the breach, the data affected, and recommended steps
 
-To report a security vulnerability, suspected breach, or unauthorized account access, email app@trueatzapp.com with subject "Security."
+To report a security vulnerability, suspected breach, or unauthorized account access, email [WildTruth Support](mailto:app@trueatzapp.com) with subject "Security."
 
 ---
 
@@ -438,7 +438,7 @@ The App uses the following services. We use diagnostics to improve the App. We d
 | Google ML Kit Text Recognition | First pass on the phone | This step runs locally. Separate uploads are described in Section 2.5. |
 | Google Cloud Functions and Cloud Vision | Additional nutrition text recognition | A label image and scan metadata go to our backend. The image may go to Cloud Vision. |
 | Open Food Facts and USDA FoodData Central | Product lookup | Barcode and network request information |
-| GitHub Pages and Squarespace | Website hosting and domain services | Web requests, including IP address |
+| OpenAI, Cloudflare, GitHub Pages, Namecheap and Squarespace | Website hosting and domain services | Web requests, including IP address |
 | Apple App Store / Google Play Store | App distribution & in-app purchases | Subscription status, receipt token |
 | Open Food Facts API | Public food database lookups | Barcode only |
 
@@ -452,7 +452,7 @@ If we add or remove third-party services in a way that materially changes how yo
 
 The WildTruth mobile App does not use cookies (cookies are a web browser concept).
 
-WildTruth uses Squarespace for the trueatzapp.com domain and GitHub Pages to host its download and information pages. When you visit, these providers can receive your IP address, browser details and the address requested. GitHub logs visitor IP addresses for security. Our download page uses no advertising cookies, tracking pixels or analytics scripts. Opening an app store takes you to a separate service with its own privacy policy.
+WildTruth uses OpenAI Sites and Cloudflare for its main download site. GitHub Pages also hosts download and information pages for existing links. Namecheap and Squarespace provide domain services. When you visit, these providers can receive your IP address, browser details and the address requested. GitHub logs visitor IP addresses for security. WildTruth has added no advertising cookies, tracking pixels or analytics scripts to this download page. Opening an app store takes you to a separate service with its own privacy policy.
 
 If we add website analytics, login or features that use cookies, we will:
 
@@ -485,7 +485,7 @@ We may update this Policy as the App evolves. When we make material changes, we 
 
 If you continue using WildTruth after changes take effect, you accept the updated Policy.
 
-A historical archive of prior versions is available on request via app@trueatzapp.com.
+A historical archive of prior versions is available on request via [WildTruth Support](mailto:app@trueatzapp.com).
 
 ---
 
@@ -493,7 +493,7 @@ A historical archive of prior versions is available on request via app@trueatzap
 
 Questions, concerns, or want to exercise your rights?
 
-**Email:** [app@trueatzapp.com](mailto:app@trueatzapp.com)
+**Email:** [WildTruth Support](mailto:app@trueatzapp.com)
 
 **Subject prefixes:**
 - "Privacy Request" — general privacy question

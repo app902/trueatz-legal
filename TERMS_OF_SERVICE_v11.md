@@ -4,7 +4,7 @@
 **Last Updated:** August 21, 2026
 **Version:** 11.3
 
-Welcome to WildTruth. These Terms of Service ("Terms") govern your use of the WildTruth mobile application (the "App"), the trueatzapp.com website, and any related services we provide (together, the "Service").
+Welcome to WildTruth. These Terms of Service ("Terms") govern your use of the WildTruth mobile application (the "App"), the WildTruth website, and any related services we provide (together, the "Service").
 
 **By creating an account, downloading the App, or using the Service in any way, you agree to be bound by these Terms.** If you do not agree, do not use the Service.
 
@@ -14,7 +14,7 @@ These Terms include important provisions affecting your legal rights, including 
 
 ## 1. Who We Are
 
-WildTruth, operated by the app owner ("we," "us," "our," the "Company"), is a Florida-based operator of the Service. Contact: **app@trueatzapp.com**.
+WildTruth, operated by the app owner ("we," "us," "our," the "Company"), is a Florida-based operator of the Service. Contact: **[WildTruth Support](mailto:app@trueatzapp.com)**.
 
 Section headings in these Terms are for convenience only and do not affect interpretation.
 
@@ -59,7 +59,7 @@ To use most features, you create an account with an email and password. We requi
 You are responsible for:
 - Keeping your password and account credentials secure and confidential
 - All activity that occurs under your account, including any unauthorized activity caused by your failure to maintain security
-- Notifying us **immediately** at app@trueatzapp.com if you suspect any unauthorized access, use, or compromise
+- Notifying [WildTruth Support](mailto:app@trueatzapp.com) **immediately** if you suspect any unauthorized access, use, or compromise
 
 **We are not liable for any losses, charges, submissions, content, or other consequences arising from unauthorized access to your account where such access resulted from your failure to maintain reasonable account security or your sharing of credentials with others.** This includes unauthorized in-app purchases.
 
@@ -305,7 +305,7 @@ We respect intellectual property rights. If you believe content on the Service i
 
 **DMCA Agent:**
 WildTruth — DMCA Agent
-Email: app@trueatzapp.com
+Email: [WildTruth Support](mailto:app@trueatzapp.com)
 Subject: DMCA Notice
 
 We will investigate notices and remove content that we determine in good faith to be infringing. Repeat infringers will have their accounts terminated.
@@ -382,7 +382,7 @@ These Terms are governed by the laws of the **State of Florida, United States**,
 
 ### 17.2 Informal resolution required first
 
-Before filing any formal claim, you must contact us at app@trueatzapp.com with subject "Dispute" and try to resolve the issue informally. We agree to do the same. Most issues can be handled directly. **Neither party may file a formal claim until 60 days after first contact**, unless the claim is for injunctive relief.
+Before filing any formal claim, you must contact [WildTruth Support](mailto:app@trueatzapp.com) with subject "Dispute" and try to resolve the issue informally. We agree to do the same. Most issues can be handled directly. **Neither party may file a formal claim until 60 days after first contact**, unless the claim is for injunctive relief.
 
 ### 17.3 Binding individual arbitration
 
@@ -402,7 +402,7 @@ You waive the right to:
 
 ### 17.5 30-day opt-out
 
-You may opt out of arbitration within 30 days of first creating your account by emailing app@trueatzapp.com with subject "Arbitration Opt-Out" and including your account email. Opting out does not affect any other provision of these Terms.
+You may opt out of arbitration within 30 days of first creating your account by emailing [WildTruth Support](mailto:app@trueatzapp.com) with subject "Arbitration Opt-Out" and including your account email. Opting out does not affect any other provision of these Terms.
 
 ### 17.6 Class action waiver — severability
 
@@ -453,7 +453,7 @@ You consent to electronic notice as legally sufficient. It is your responsibilit
 
 ### 20.2 Notices to us
 
-Send notices to: **app@trueatzapp.com** with a clear subject line.
+Send notices to: **[WildTruth Support](mailto:app@trueatzapp.com)** with a clear subject line.
 
 ---
 
@@ -513,7 +513,7 @@ WildTruth operates the Service as an independent provider. Nothing in these Term
 
 ### 22.8 Privacy
 
-Your privacy is governed by our **Privacy Policy** at trueatzapp.com/privacy, which is incorporated by reference. Nothing in these Terms waives the privacy commitments described in that policy.
+Your privacy is governed by our [Privacy Policy](PRIVACY_POLICY_v11.html), which is incorporated by reference. Nothing in these Terms waives the privacy commitments described in that policy.
 
 ### 22.9 Export controls
 
@@ -529,7 +529,7 @@ Except as expressly stated in Section 18 (Apple), no third party shall be deemed
 
 Questions about these Terms?
 
-**Email:** app@trueatzapp.com
+**Email:** [WildTruth Support](mailto:app@trueatzapp.com)
 **Subject:** Terms of Service
 
 For DMCA notices: subject "DMCA Notice"

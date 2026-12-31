@@ -71,4 +71,4 @@ WildTruth scoring rejects outdated Nutri-Score dogma. Saturated fat from real me
 
 This CHANGELOG is public so users, brands, and regulators can audit every scoring rule change with date and rationale. Brands cannot pay to influence scores. No food brand can buy or influence a better score. WildTruth has no commercial relationships with food manufacturers that affect scoring.
 
-For questions: **app@trueatzapp.com**
+For questions: **[WildTruth Support](mailto:app@trueatzapp.com)**
